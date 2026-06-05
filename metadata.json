@@ -1,0 +1,6 @@
+{
+  "name": "DeepTech Ecosystem Platform",
+  "description": "A sub-sector agnostic startup platform bridging academia and industry through skill playbooks, PhD career guidance, and sandboxed co-founder opportunities in Quantum, Biotech, and SpaceTech.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
